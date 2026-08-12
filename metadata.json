@@ -1,0 +1,6 @@
+{
+  "name": "Panes Sin Culpa",
+  "description": "Aprende panadería sin gluten, sin azúcar y sin leche. Curso online con video lecciones y ebooks descargables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
